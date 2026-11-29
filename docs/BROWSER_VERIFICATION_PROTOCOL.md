@@ -4,7 +4,7 @@
 
 ## 共通基盤
 
-PC上のPlaywrightを優先し、PC利用不能時のみCloudflare Browser Runを利用する。GitHub Actions、ChatGPT Work、外部AI APIを必須としない。共通基盤本体を各アプリへ複製しない。配布元は `tools/browser-verifier/`。現時点では初期kitであり未配備。
+PC上のPlaywrightを優先し、PC利用不能時のみCloudflare Browser Runを利用する。GitHub Actions、ChatGPT Work、外部AI APIを必須としない。共通基盤本体を各アプリへ複製しない。`tools/browser-verifier/` は参照用の初期kit。運用正本は独立した非公開リポジトリ。Cloudflare側の撮影・操作・結果保存・AIによる画像読み戻しは実証済み。PC側は未接続。
 
 ## アプリ設定
 
@@ -22,4 +22,8 @@ PC上のPlaywrightを優先し、PC利用不能時のみCloudflare Browser Run�
 
 ## 独立実行基盤
 
-実行基盤は独立した非公開repositoryへ移行済み。公開starterのkitは初期実装の参照用であり、運用中の正本ではない。管理者から提供された非公開接続先を使用する。現在は配備・接続試験前のため unconfigured を維持する。
+実行基盤は独立した非公開repositoryへ移行済み。公開starterのkitは初期実装の参照用であり、運用中の正本ではない。管理者から提供された非公開接続先を使用する。基盤全体の実証と個別アプリの接続状態を区別し、個別アプリは実際の登録・検証結果取得まで unconfigured を維持する。
+
+## 個別アプリの登録
+
+新規公開アプリのURLが確定したら、今回の対象・必要なページ・静的/API origin・副作用のない操作対象を確認する。管理者が許可した対象のみ共通基盤の非公開 `config/targets.json` に登録し、個別の `verification/browser.config.json` に実際のアプリID、公開URL、必要な検証項目を記録する。既存アプリも検証が必要になった段階で同じ方式を使用できる。登録後、非公開Issue経由で実行し、JSONと実画像の読み戻しまで確認する。共通基盤のURL・登録先・Secretを公開ファイルへ記載しない。登録機能の実環境試験は共通基盤の証跡を確認してから使用する。任意URLをIssueに書いて許可を回避しない。アプリ登録だけを理由にCloudflare側の変数・設定を追加しない。

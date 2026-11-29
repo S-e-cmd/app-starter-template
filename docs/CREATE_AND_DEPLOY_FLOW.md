@@ -125,3 +125,5 @@ Cloudflareを使用しない構成の場合は不要なCloudflare設定を案内
 ## 実画面確認
 
 公開後にUI・ブラウザ操作がrequired verificationなら `docs/BROWSER_VERIFICATION_PROTOCOL.md` に従い、利用可能な共通基盤または代替手段で確認する。
+
+共通基盤で許可済み対象が未登録なら、公開URL確定後に非公開registryへ必要範囲を登録し、実際の画面・操作の証跡を取得する。登録方式と現在の接続状態は `docs/BROWSER_VERIFICATION_PROTOCOL.md` を参照する。

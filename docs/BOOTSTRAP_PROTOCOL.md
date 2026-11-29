@@ -76,3 +76,5 @@ GitHubの `Use this template` は不要です。ユーザーにテンプレー�
 ## 公開Webアプリの実画面検証設定
 
 公開Webアプリでは `templates/core/verification/browser.config.json` をアプリへ展開し、`docs/BROWSER_VERIFICATION_PROTOCOL.md` に従う。共通基盤本体を複製せず、未設定を接続済みと記録しない。
+
+公開URL確定後は管理者が許可した対象を共通基盤の非公開registryへ登録し、実際に検証結果を読み戻してから個別設定を接続済みにする。共通基盤の稼働と個別アプリの検証完了を混同しない。

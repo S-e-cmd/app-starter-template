@@ -310,7 +310,19 @@
       "requireImageReadbackProofBeforeConfigured": true,
       "privateJobsAndResultsOnly": true,
       "kitRole": "reference-snapshot-only",
-      "runtimeSource": "separate-private-repository-managed-outside-public-starter"
+      "runtimeSource": "separate-private-repository-managed-outside-public-starter",
+      "runtimeEvidence": {
+        "cloudCaptureAndImageReadback": "verified",
+        "cloudClickAndTextAssertion": "verified",
+        "localRunner": "unverified",
+        "automaticFailover": "unverified"
+      },
+      "registration": {
+        "registryPath": "config/targets.json",
+        "scope": "private-runtime-repository",
+        "requireAuthorizedTarget": true,
+        "verifyRegistrationRuntimeBeforeUse": true
+      }
     }
   },
   "buildNumberPolicy": {
