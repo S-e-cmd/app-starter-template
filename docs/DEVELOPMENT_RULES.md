@@ -118,3 +118,7 @@ GitHub Actionsは標準採用しません。
 6. GitHub Actions。
 
 Actionsを採用するのは、GitHub上で実行する必然性があり、実行頻度と消費量が妥当で、他の方法より明確に適している場合に限ります。
+
+## 実画面検証
+
+変更の目的にUI・操作・ブラウザ通信が関係する場合は `docs/BROWSER_VERIFICATION_PROTOCOL.md` を参照する。撮影成功だけで機能成功を判定しない。

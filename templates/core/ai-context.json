@@ -59,5 +59,10 @@
     "thenReadParentManifest": true,
     "latestParentRulesDoNotByThemselvesJustifyExistingAppRestructure": true,
     "readStarterEntrypointFirst": true
+  },
+  "browserVerification": {
+    "config": "verification/browser.config.json",
+    "protocol": "https://raw.githubusercontent.com/S-e-cmd/app-starter-template/main/docs/BROWSER_VERIFICATION_PROTOCOL.md",
+    "defaultStatus": "unconfigured"
   }
 }

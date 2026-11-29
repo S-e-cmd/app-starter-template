@@ -61,3 +61,7 @@ GitHub Actionsは標準では使用しません。ローカルのstarter整合�
 ```bash
 node tools/verify-template.mjs
 ```
+
+## 共通ブラウザ検証
+
+[Browser Verification Protocol](docs/BROWSER_VERIFICATION_PROTOCOL.md) と [共通基盤初期kit](tools/browser-verifier/README.md) を参照。PC優先・Cloudflare代替。実環境接続試験までは未設定として扱います。

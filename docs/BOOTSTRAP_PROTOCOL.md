@@ -72,3 +72,7 @@ GitHubの `Use this template` は不要です。ユーザーにテンプレー�
 6. 以後はユーザーの現在目的に応じて通常の更新または整備Protocolへ移行する。
 
 ブートストラップと初期実装は同じ作業単位で完了させ、自己引き継ぎ情報が欠けた状態を完成扱いにしません。
+
+## 公開Webアプリの実画面検証設定
+
+公開Webアプリでは `templates/core/verification/browser.config.json` をアプリへ展開し、`docs/BROWSER_VERIFICATION_PROTOCOL.md` に従う。共通基盤本体を複製せず、未設定を接続済みと記録しない。

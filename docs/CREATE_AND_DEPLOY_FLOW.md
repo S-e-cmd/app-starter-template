@@ -121,3 +121,7 @@ blockedなら理由、代替確認、残存riskを記録します。
 - 公開後の必要確認を行った、またはblocked項目を明示した。
 
 Cloudflareを使用しない構成の場合は不要なCloudflare設定を案内しません。
+
+## 実画面確認
+
+公開後にUI・ブラウザ操作がrequired verificationなら `docs/BROWSER_VERIFICATION_PROTOCOL.md` に従い、利用可能な共通基盤または代替手段で確認する。

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "unconfigured",
+  "appId": null,
+  "publicEntryUrl": null,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "checks": [],
+  "connectionDetails": "private-management-only"
+}

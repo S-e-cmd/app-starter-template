@@ -156,3 +156,7 @@ transform-existingではplanning / implementation / migration / cutover / verifi
 文書は実装、runtime、設定、authoritative external contract等で確認した内容だけを記載します。未確認は `unknown` とし、file名や命名から推測して埋めません。
 
 data flow、source of truth、write target、derived rule、refresh / cache / fallbackが変わるcode変更では、該当するlocal data-flow文書も同じ変更単位で更新します。文書と実装が食い違う場合はmismatchとして扱い、文書だけを根拠に実装を変更しません。
+
+## 10. 実画面の検証
+
+公開Webアプリの画面・操作・通信が今回の目的に関係する場合は `docs/BROWSER_VERIFICATION_PROTOCOL.md` を適用し、接続済み共通基盤を優先する。未設定を稼働済みと仮定しない。

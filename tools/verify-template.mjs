@@ -57,3 +57,8 @@ if (errors.length) {
 }
 
 console.log("template verification passed");
+
+const browserConfig=JSON.parse(await readFile("templates/core/verification/browser.config.json","utf8"));
+if(browserConfig.status!=="unconfigured"||!manifest.verificationPolicy?.browserVerification)throw Error("browser verification metadata mismatch");
+for(const path of ["docs/BROWSER_VERIFICATION_PROTOCOL.md","tools/browser-verifier/src/worker.mjs","tools/browser-verifier/src/agent.mjs","tools/browser-verifier/src/capture.mjs"])await access(path,constants.R_OK);
+console.log("browser verification metadata passed");

@@ -295,7 +295,21 @@
     ],
     "commitDeployOrHttpSuccessAloneIsNotFunctionalSuccess": true,
     "partialVerificationMustNotBeGeneralizedToUnverifiedPurposeState": true,
-    "purposeStateMustBeVerified": true
+    "purposeStateMustBeVerified": true,
+    "browserVerification": {
+      "protocol": "docs/BROWSER_VERIFICATION_PROTOCOL.md",
+      "kit": "tools/browser-verifier/",
+      "appConfig": "verification/browser.config.json",
+      "defaultStatus": "unconfigured",
+      "executionOrder": [
+        "local-playwright",
+        "cloudflare-browser-run"
+      ],
+      "githubActionsRequired": false,
+      "chatgptWorkRequired": false,
+      "requireImageReadbackProofBeforeConfigured": true,
+      "privateJobsAndResultsOnly": true
+    }
   },
   "buildNumberPolicy": {
     "format": "YYYYMMDD-NN",
@@ -524,7 +538,8 @@
       "docs/UI_RULES.md",
       "docs/PROJECT_STATUS.md"
     ],
-    "completionCheck": "docs/TEMPLATE_CHECKLIST.md"
+    "completionCheck": "docs/TEMPLATE_CHECKLIST.md",
+    "browserVerificationConfigForPublishedWebApps": "templates/core/verification/browser.config.json"
   },
   "deploymentPolicy": {
     "mode": "ai-populate-repository",

@@ -1,0 +1,29 @@
+{
+  "name": "shared-browser-verifier",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "browser": {
+    "binding": "BROWSER"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "browser-verifier",
+      "database_id": "REPLACE_WITH_D1_ID"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  },
+  "vars": {
+    "JOB_REPO": "OWNER/PRIVATE_JOB_REPO",
+    "TARGETS_JSON": "{}",
+    "REQUESTERS_JSON": "[]",
+    "CLOUD_ENABLED": "false"
+  }
+}

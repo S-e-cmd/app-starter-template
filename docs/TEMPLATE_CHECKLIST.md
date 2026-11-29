@@ -301,3 +301,10 @@ hold伝播が必要なのは、後続作業がblocked inputを直接使用する
 - Major Change Planningとauthorization / completion / cleanupの境界。
 
 同じcaseで別AIのscope、Evidence、authorization、Production Mutation、continuation、completion、Protocolが大きく割れる場合は、rule不足または表現曖昧として扱います。
+
+## 実画面検証（該当時）
+
+- 個別設定と実際の接続状態が一致する。
+- 必要な画面、期待状態、対象build、エラーを確認したか、blockedと代替確認を記録した。
+- 非公開依頼・結果の保存先を使用する。
+- 今回と無関係な検証を追加しない。
