@@ -1,3 +1,5 @@
+> 初期kitの参照用スナップショットです。運用コードは独立した非公開repositoryへ移行済みです。新規配備には管理者が指定する独立リポジトリを使用してください。
+
 # Shared Browser Verifier — 初期kit / 未配備
 
 公開starterは配布元のみ。実際の依頼先は新規の非公開GitHub repository。PC側Playwright、Cloudflare Browser Run、D1排他claim、GitHub Issues / Contents APIを利用する。GitHub Actions不要。

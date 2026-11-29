@@ -308,7 +308,9 @@
       "githubActionsRequired": false,
       "chatgptWorkRequired": false,
       "requireImageReadbackProofBeforeConfigured": true,
-      "privateJobsAndResultsOnly": true
+      "privateJobsAndResultsOnly": true,
+      "kitRole": "reference-snapshot-only",
+      "runtimeSource": "separate-private-repository-managed-outside-public-starter"
     }
   },
   "buildNumberPolicy": {

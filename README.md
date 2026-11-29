@@ -65,3 +65,5 @@ node tools/verify-template.mjs
 ## 共通ブラウザ検証
 
 [Browser Verification Protocol](docs/BROWSER_VERIFICATION_PROTOCOL.md) と [共通基盤初期kit](tools/browser-verifier/README.md) を参照。PC優先・Cloudflare代替。実環境接続試験までは未設定として扱います。
+
+共通基盤の運用コードは独立した非公開repositoryへ移行済みです。公開kitは参照用です。
