@@ -315,13 +315,22 @@
         "cloudCaptureAndImageReadback": "verified",
         "cloudClickAndTextAssertion": "verified",
         "localRunner": "unverified",
-        "automaticFailover": "unverified"
+        "automaticFailover": "unverified",
+        "cloudIsolatedReadWriteSubstitution": "verified"
       },
       "registration": {
         "registryPath": "config/targets.json",
         "scope": "private-runtime-repository",
         "requireAuthorizedTarget": true,
-        "verifyRegistrationRuntimeBeforeUse": true
+        "verifyRegistrationRuntimeBeforeUse": true,
+        "supportedModes": [
+          "public",
+          "isolated-ui"
+        ],
+        "requireStaticAssetReviewForIsolation": true,
+        "requireRuntimeEvidenceBeforeIndividualConfigured": true,
+        "useCandidateProbeIdsForUnconfirmedOrigins": true,
+        "existingAppsBulkRegistry": true
       }
     }
   },
